@@ -1,13 +1,2 @@
 # Zile-
-<!DOCTYPE html>
-<html>
-<head>
-    <title>My First Website</title>
-</head>
-<body>
-
-    <h1>Hello World!</h1>
-    <p>This is my first HTML page.</p>
-
-</body>
-</html>
+<h2>I am a QUEEN</h2>
